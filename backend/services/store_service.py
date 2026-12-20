@@ -24,13 +24,14 @@ def get_document_store() -> DocumentStore:
         with _store_lock:
             if _store_instance is None:
                 _store_instance = DocumentStore()
-                # Optional auto-seed for stateless/demo deployments (e.g. Hugging Face Spaces)
-                if (
-                    os.getenv("AUTO_LOAD_SAMPLES", "false").lower() == "true"
-                    and not _store_instance.list_documents()
-                ):
+                auto_load = os.getenv("AUTO_LOAD_SAMPLES", "false").lower() == "true"
+                # Stateless/free-tier recovery: seed sample docs or rebuild missing FAISS index
+                if auto_load:
                     try:
-                        _store_instance.load_sample_dataset()
+                        if not _store_instance.list_documents():
+                            _store_instance.load_sample_dataset()
+                        elif _store_instance.vector_store is None:
+                            _store_instance.rebuild_index()
                     except Exception:
                         pass
     return _store_instance

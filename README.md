@@ -77,6 +77,26 @@ cd ..
 ```
 Open `http://localhost:5000` — Flask serves both the built React app and `/api/*`.
 
+## Free Deployment on Render
+
+This repository includes a single-service **`render.yaml`** configured for the **Render Free** plan (`plan: free`, no paid disk).
+
+### Important Free-Tier Notes
+- **Ephemeral storage:** Render Free has no persistent disk. Uploaded files, generated history, and the runtime FAISS index are stored in `/tmp/placementguard_data` and reset whenever the service restarts or redeploys.
+- **Automatic sample rebuild:** With `AUTO_LOAD_SAMPLES=true`, the backend automatically reloads the bundled `data/sample_documents/` and rebuilds the FAISS index on startup if the index is empty or missing.
+- **Cold starts & memory:** Free instances sleep after inactivity and have 512 MB RAM; `render.yaml` installs CPU-only PyTorch and runs a single Gunicorn worker (`--workers 1`) to minimize memory usage.
+
+### Steps to Deploy
+1. Push your latest code to GitHub (make sure `.env` is **not** committed).
+2. Go to [Render Dashboard](https://dashboard.render.com) → **New → Blueprint**.
+3. Connect this GitHub repository — Render reads `render.yaml` automatically.
+4. When prompted for environment variables, set:
+   - `GROQ_API_KEY` = your Groq API key (`gsk_...`)
+5. Click **Apply** and wait for the build to complete.
+6. Verify deployment:
+   - Open `https://<your-service>.onrender.com/api/health` → confirm `"status": "ok"`.
+   - Open `https://<your-service>.onrender.com` → the React app loads with sample documents indexed.
+
 ## API Endpoints
 
 | Method | Endpoint | Purpose |
