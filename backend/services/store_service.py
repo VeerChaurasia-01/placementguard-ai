@@ -1,5 +1,6 @@
 """Thread-safe singleton service wrapping PlacementGuard AI core modules."""
 
+import os
 import threading
 from typing import Dict, Tuple
 
@@ -23,6 +24,15 @@ def get_document_store() -> DocumentStore:
         with _store_lock:
             if _store_instance is None:
                 _store_instance = DocumentStore()
+                # Optional auto-seed for stateless/demo deployments (e.g. Hugging Face Spaces)
+                if (
+                    os.getenv("AUTO_LOAD_SAMPLES", "false").lower() == "true"
+                    and not _store_instance.list_documents()
+                ):
+                    try:
+                        _store_instance.load_sample_dataset()
+                    except Exception:
+                        pass
     return _store_instance
 
 
