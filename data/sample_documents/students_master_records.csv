@@ -1,0 +1,11 @@
+student_id,student_name,branch,graduation_year,cgpa,active_backlogs,previous_backlogs,record_status,record_date,source
+STU101,Aarav Sharma,CSE,2027,7.5,0,0,Official,2026-09-25,Registrar Academic ERP
+STU102,Priya Nair,IT,2027,6.6,0,0,Official,2026-09-25,Registrar Academic ERP
+STU103,Rohan Verma,CSE,2027,8.2,1,1,Official,2026-09-25,Registrar Academic ERP
+STU104,Ananya Iyer,ECE,2027,7.2,0,0,Official,2026-09-25,Registrar Academic ERP
+STU105,Vikram Singh,EEE,2027,7.8,0,0,Official,2026-09-25,Registrar Academic ERP
+STU106,Sneha Patel,CSE,2027,7.1,0,0,Official,2026-09-25,Registrar Academic ERP
+STU107,Kabir Mehta,ME,2027,7.0,0,1,Official,2026-09-25,Registrar Academic ERP
+STU108,Meera Reddy,IT,2026,8.5,0,0,Official,2026-09-25,Registrar Academic ERP
+STU109,Arjun Das,CSE,2027,6.9,0,3,Official,2026-09-25,Registrar Academic ERP
+STU110,Divya Joshi,ECE,2027,8.0,0,0,Official,2026-09-25,Registrar Academic ERP

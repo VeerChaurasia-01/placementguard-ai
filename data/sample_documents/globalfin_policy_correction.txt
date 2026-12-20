@@ -1,0 +1,25 @@
+Document ID: DOC005
+Document Name: GlobalFin Corp Official Policy Correction Addendum
+Company Name: GlobalFin Corp
+Document Type: Policy Correction
+Document Status: Correction
+Version: 1.1
+Document Date: 2026-09-18
+Source: Official Placement Cell Addendum Email (Signed)
+References: DOC004
+
+OFFICIAL CORRECTION / ADDENDUM TO DOC004 - GLOBALFIN CORP
+
+This official signed correction modifies the GlobalFin Corp Placement Eligibility Policy (DOC004, dated 2026-08-20).
+
+Updated Criteria (effective immediately):
+1. Minimum CGPA: Lowered from 7.5 to 7.0
+2. Eligible Academic Branches: Expanded to include ECE (now CSE, IT, ECE)
+
+Unchanged Criteria (remain as stated in DOC004):
+- Active Backlogs: 0
+- Previous Backlogs: 0
+- Graduation Year: 2027
+
+All other provisions of DOC004 remain in effect.
+Approved by: Dean of Placements & GlobalFin Corp Lead Recruiter.

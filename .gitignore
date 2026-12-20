@@ -1,0 +1,29 @@
+# Secrets & environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Runtime data (persisted on Render Disk in production)
+data/uploads/*
+data/faiss_index/*
+data/check_history.json
+data/document_registry.json
+!data/uploads/.gitkeep
+!data/faiss_index/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

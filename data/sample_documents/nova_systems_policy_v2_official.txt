@@ -1,0 +1,20 @@
+Document ID: DOC007
+Document Name: Nova Systems Official Placement Policy
+Company Name: Nova Systems
+Document Type: Placement Policy
+Document Status: Official
+Version: 2.0
+Document Date: 2026-09-05
+Source: Nova Systems Official Drive Brochure
+Supersedes: DOC006
+
+OFFICIAL PLACEMENT ELIGIBILITY POLICY - NOVA SYSTEMS (2027 BATCH)
+
+This official policy replaces version 1.0 (DOC006).
+
+Eligibility Criteria:
+1. Minimum CGPA: 6.8
+2. Active Backlogs: 0
+3. Previous Backlogs: Maximum 1 previous backlog allowed
+4. Eligible Academic Branches: CSE, IT, ECE, EEE, ME
+5. Graduation Year: 2027

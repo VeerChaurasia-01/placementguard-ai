@@ -1,0 +1,19 @@
+Document ID: DOC002
+Document Name: ABC Technologies Initial Eligibility Policy (Old)
+Company Name: ABC Technologies
+Document Type: Placement Policy
+Document Status: Superseded
+Version: 1.0
+Document Date: 2026-07-01
+Source: ABC Technologies Campus Drive Circular
+
+OLD PLACEMENT ELIGIBILITY POLICY - ABC TECHNOLOGIES (SUPERSEDED)
+
+Notice: This version 1.0 policy has been superseded by version 2.0 (DOC001) dated 2026-09-10.
+
+Old Eligibility Criteria (NO LONGER VALID):
+1. Minimum CGPA: 6.5
+2. Active Backlogs: 0
+3. Previous Backlogs: Maximum 3 historical backlogs
+4. Eligible Academic Branches: CSE, IT, ECE, EEE
+5. Graduation Year: 2027

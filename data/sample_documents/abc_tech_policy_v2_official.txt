@@ -1,0 +1,25 @@
+Document ID: DOC001
+Document Name: ABC Technologies Placement Eligibility Policy (Final)
+Company Name: ABC Technologies
+Document Type: Placement Policy
+Document Status: Official
+Version: 2.0
+Document Date: 2026-09-10
+Source: ABC Technologies HR & College Placement Cell
+Supersedes: DOC002
+
+OFFICIAL PLACEMENT ELIGIBILITY POLICY - ABC TECHNOLOGIES (2027 BATCH)
+
+This document is the final, approved, and authoritative placement eligibility policy for ABC Technologies campus recruitment drive (Academic Year 2026-2027). It officially supersedes version 1.0 (DOC002).
+
+Eligibility Criteria:
+1. Minimum CGPA: 7.0 (on a 10.0 scale)
+2. Active Backlogs: 0 (no active backlogs permitted at the time of application)
+3. Previous Backlogs: Maximum 2 historical/cleared backlogs allowed
+4. Eligible Academic Branches: CSE, IT, ECE
+5. Graduation Year: 2027
+
+Notes:
+- Any earlier versions (including DOC002) are superseded and invalid.
+- Any unapproved draft proposals (including v3.0 draft) are NOT binding until formally signed and released.
+- Approved by: Placement Officer, Training & Placement Cell.

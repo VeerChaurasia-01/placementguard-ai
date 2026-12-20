@@ -1,0 +1,191 @@
+/* PlacementGuard AI — Navy, White & Subtle Blue SaaS Styling */
+
+:root {
+  --pg-navy: #0f2544;
+  --pg-navy-light: #1b3b6f;
+  --pg-accent: #2563eb;
+  --pg-accent-soft: #eff6ff;
+  --pg-border: rgba(15, 37, 68, 0.12);
+  --pg-surface: #ffffff;
+  --pg-muted: #64748b;
+  --pg-eligible-bg: #ecfdf5;
+  --pg-eligible-fg: #065f46;
+  --pg-eligible-border: #10b981;
+  --pg-ineligible-bg: #fef2f2;
+  --pg-ineligible-fg: #991b1b;
+  --pg-ineligible-border: #ef4444;
+  --pg-insufficient-bg: #fffbeb;
+  --pg-insufficient-fg: #92400e;
+  --pg-insufficient-border: #f59e0b;
+}
+
+/* Main container spacing */
+.block-container {
+  padding-top: 1.5rem;
+  padding-bottom: 2.5rem;
+  max-width: 1180px;
+}
+
+/* Brand Hero Banner */
+.pg-hero {
+  background: linear-gradient(135deg, #0f2544 0%, #1b3b6f 65%, #2563eb 100%);
+  color: #ffffff;
+  padding: 1.4rem 1.8rem;
+  border-radius: 14px;
+  margin-bottom: 1.4rem;
+  box-shadow: 0 8px 24px rgba(15, 37, 68, 0.16);
+}
+
+.pg-hero h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.pg-hero p {
+  margin: 0.35rem 0 0 0;
+  font-size: 0.98rem;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+/* KPI Metric Cards */
+.pg-metric-card {
+  background: var(--pg-surface);
+  border: 1px solid var(--pg-border);
+  border-radius: 12px;
+  padding: 1rem 1.15rem;
+  box-shadow: 0 2px 8px rgba(15, 37, 68, 0.05);
+  margin-bottom: 0.75rem;
+}
+
+.pg-metric-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--pg-muted);
+  margin-bottom: 0.35rem;
+}
+
+.pg-metric-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--pg-navy);
+  line-height: 1.15;
+}
+
+.pg-metric-card.green .pg-metric-value { color: #047857; }
+.pg-metric-card.red .pg-metric-value { color: #b91c1c; }
+.pg-metric-card.amber .pg-metric-value { color: #b45309; }
+
+/* Decision Banner */
+.pg-decision-banner {
+  border-radius: 14px;
+  padding: 1.25rem 1.5rem;
+  margin: 1rem 0 1.25rem 0;
+  border-left: 6px solid transparent;
+  box-shadow: 0 4px 14px rgba(15, 37, 68, 0.08);
+}
+
+.pg-decision-banner.eligible {
+  background: var(--pg-eligible-bg);
+  border-left-color: var(--pg-eligible-border);
+  color: var(--pg-eligible-fg);
+}
+
+.pg-decision-banner.ineligible {
+  background: var(--pg-ineligible-bg);
+  border-left-color: var(--pg-ineligible-border);
+  color: var(--pg-ineligible-fg);
+}
+
+.pg-decision-banner.insufficient_info {
+  background: var(--pg-insufficient-bg);
+  border-left-color: var(--pg-insufficient-border);
+  color: var(--pg-insufficient-fg);
+}
+
+.pg-decision-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  margin-bottom: 0.35rem;
+}
+
+.pg-decision-reason {
+  font-size: 0.98rem;
+  line-height: 1.5;
+  margin: 0;
+  color: inherit;
+}
+
+/* Evidence Pill Badges */
+.pg-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 0.75rem 0;
+}
+
+.pg-doc-badge {
+  display: inline-block;
+  background: #eff6ff;
+  color: #1e40af;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.pg-status-chip {
+  display: inline-block;
+  border-radius: 6px;
+  padding: 0.15rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.pg-status-chip.satisfied { background: #dcfce7; color: #166534; }
+.pg-status-chip.not_satisfied { background: #fee2e2; color: #991b1b; }
+.pg-status-chip.unknown { background: #fef3c7; color: #92400e; }
+
+.pg-section-card {
+  background: var(--pg-surface);
+  border: 1px solid var(--pg-border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+/* Dark theme adjustments */
+@media (prefers-color-scheme: dark) {
+  .pg-metric-card,
+  .pg-section-card {
+    background: rgba(15, 37, 68, 0.35);
+    border-color: rgba(148, 163, 184, 0.25);
+  }
+  .pg-metric-value {
+    color: #f8fafc;
+  }
+  .pg-metric-label {
+    color: #cbd5e1;
+  }
+}
+
+/* Subtle polish on buttons */
+div.stButton > button[kind="primary"] {
+  background-color: var(--pg-accent);
+  border-color: var(--pg-accent);
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+div.stButton > button[kind="primary"]:hover {
+  background-color: var(--pg-navy-light);
+  border-color: var(--pg-navy-light);
+}

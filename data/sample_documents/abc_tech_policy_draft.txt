@@ -1,0 +1,19 @@
+Document ID: DOC003
+Document Name: ABC Technologies Policy Revision Proposal (DRAFT)
+Company Name: ABC Technologies
+Document Type: Placement Policy
+Document Status: Draft
+Version: 3.0-draft
+Document Date: 2026-10-01
+Source: Internal Discussion Draft (Unapproved)
+
+DRAFT - NOT FOR OFFICIAL USE - DO NOT ENFORCE
+
+Proposed Eligibility Criteria (Under Internal Review, NOT Approved):
+1. Minimum CGPA: 7.5
+2. Active Backlogs: 0
+3. Previous Backlogs: 0
+4. Eligible Academic Branches: CSE, IT
+5. Graduation Year: 2027
+
+Warning: This document is a working draft only and has NOT been ratified by ABC Technologies or the Placement Cell. It must NOT override Official Policy v2.0 (DOC001).
