@@ -7,7 +7,7 @@ PlacementGuard AI is a full-stack AI web application built for the **Context War
 ## Architecture
 
 - **Frontend**: React.js (Vite), Tailwind CSS, Framer Motion, Lucide React, Axios, React Router
-- **Backend**: Python, Flask REST API, Gunicorn (production), serves the built React SPA in a single Render web service
+- **Backend**: Python, Flask REST API, Gunicorn (production), serves the built React SPA
 - **AI / RAG Core (reused intact)**: LangChain, Groq API (`ChatGroq`), HuggingFace `all-MiniLM-L6-v2` embeddings, FAISS vector database, `PyPDFLoader` + TXT + CSV ingestion, policy conflict resolver, and post-decision minimal-evidence auditor
 
 ## Project Structure
@@ -34,14 +34,13 @@ Klymb/
 │   ├── package.json
 │   └── vite.config.js
 ├── core/                      # Existing AI/RAG engine (preserved intact)
-├── config/settings.py         # Env-driven config (supports DATA_DIR for persistent disk)
+├── config/settings.py         # Env-driven config
 ├── prompts/                   # Prompt-injection-safe LLM templates
 ├── data/
 │   ├── sample_documents/      # 10 sample docs (DOC001–DOC010)
 │   ├── uploads/
 │   └── faiss_index/
 ├── tests/test_cases.py        # 8-scenario evaluation suite
-├── render.yaml                # Single-service Render Blueprint with persistent disk
 └── .env.example
 ```
 
@@ -77,19 +76,6 @@ cd ..
 .\venv\Scripts\python.exe -m backend.app
 ```
 Open `http://localhost:5000` — Flask serves both the built React app and `/api/*`.
-
-## Deploying Live on Render
-
-1. Push this repository to GitHub (make sure `.env` is **not** committed).
-2. In the [Render Dashboard](https://dashboard.render.com), click **New → Blueprint** and connect your GitHub repo.
-3. Render automatically reads `render.yaml` and configures:
-   - Single web service building `frontend/dist` and installing `backend/requirements.txt`
-   - Persistent disk mounted at `/var/data` (`DATA_DIR=/var/data`) for uploads, registry, FAISS index, and check history
-   - Health check at `/api/health`
-4. Set `GROQ_API_KEY` in Render's **Environment** settings (never in frontend env vars).
-5. Click **Apply** and wait for the build to complete — Render will provide your live HTTPS URL.
-
-> Note: On Render's free tier (no persistent disk), omit the `disk:` block in `render.yaml`; the app will still work and load the sample dataset on demand, though uploads reset on restart.
 
 ## API Endpoints
 
